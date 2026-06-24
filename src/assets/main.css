@@ -1,0 +1,28 @@
+/* src/assets/main.css */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  color: #213547;
+  background: #fff;
+}
+
+.horse-list__table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.horse-list__table th,
+.horse-list__table td {
+  border: 1px solid #ddd;
+  padding: 4px 8px;
+  text-align: center;
+}
+
+.horse-list__table th {
+  background-color: #f0f0f0;
+}
